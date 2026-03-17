@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>DATE CALCULATOR</h1>
+    <form method="dialog">
+        <input type="date" name="date1" id="date1">
+        <input type="date" name="date2" id="date2">
+        <input type="submit" onclick="calc()" value="Calculate">
+    </form>
+    <p id="result"></p>
+
+    <script>
+        function calc(){
+            let d1g, d2g, d1, d2;
+            d1g = document.getElementById("date1");
+            d2g = document.getElementById("date2");
+            
+            d1 = d1g.value;
+            d2 = d2g.value;
+            
+            console.log(d1);
+            console.log(d2);
+
+            let dsec1, dsec2;
+
+            dsec1 = new Date(d1);
+            dsec2 = new Date(d2);
+
+            console.log(dsec1);
+            console.log(dsec2);
+
+            let dategap = dsec2 - dsec1;
+            console.log(dategap)
+        }
+
+    </script>
+</body>
+</html>
